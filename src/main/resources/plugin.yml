@@ -1,7 +1,0 @@
-name: VioletKumar
-version: 1.0
-main: xyz.ismetadalar.violetKumar.Main
-commands:
-  kumar:
-    description: Kumar menusunu acar.
-    usage: /kumar
